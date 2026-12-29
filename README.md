@@ -1,5 +1,9 @@
 # Awesome Manifestation Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank circles one drawing in a notebook while a white robot turns the page">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/frankxai/awesome-manifestation-skills?style=flat)](https://github.com/frankxai/awesome-manifestation-skills) [![Last commit](https://img.shields.io/github/last-commit/frankxai/awesome-manifestation-skills?style=flat)](https://github.com/frankxai/awesome-manifestation-skills/commits/main)
 
 > Web-first tools for reflective, observable, human-owned practices—not guarantees of personal outcomes.
